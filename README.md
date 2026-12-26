@@ -8,7 +8,7 @@
 
 | 正式版 | 安装包 | 校验文件 |
 | --- | --- | --- |
-| [2.5.0-4](https://github.com/OLOrz996/openwrt-plugin-releases/releases/tag/luci-app-fgt-ipsec-client-v2.5.0-4) | [下载 IPK](https://github.com/OLOrz996/openwrt-plugin-releases/releases/download/luci-app-fgt-ipsec-client-v2.5.0-4/luci-app-fgt-ipsec-client_2.5.0-4_all.ipk) | [下载 SHA-256](https://github.com/OLOrz996/openwrt-plugin-releases/releases/download/luci-app-fgt-ipsec-client-v2.5.0-4/luci-app-fgt-ipsec-client_2.5.0-4_all.ipk.sha256) |
+| [2.5.0-5](https://github.com/OLOrz996/openwrt-plugin-releases/releases/tag/luci-app-fgt-ipsec-client-v2.5.0-5) | [下载 IPK](https://github.com/OLOrz996/openwrt-plugin-releases/releases/download/luci-app-fgt-ipsec-client-v2.5.0-5/luci-app-fgt-ipsec-client_2.5.0-5_all.ipk) | [下载 SHA-256](https://github.com/OLOrz996/openwrt-plugin-releases/releases/download/luci-app-fgt-ipsec-client-v2.5.0-5/luci-app-fgt-ipsec-client_2.5.0-5_all.ipk.sha256) |
 
 ### 安装与升级
 
@@ -20,8 +20,8 @@
 
 ```sh
 cd /tmp &&
-sha256sum -c luci-app-fgt-ipsec-client_2.5.0-4_all.ipk.sha256 &&
-opkg install ./luci-app-fgt-ipsec-client_2.5.0-4_all.ipk
+sha256sum -c luci-app-fgt-ipsec-client_2.5.0-5_all.ipk.sha256 &&
+opkg install ./luci-app-fgt-ipsec-client_2.5.0-5_all.ipk
 ```
 
 4. 重新登录 LuCI，打开 **VPN → FGT IPsec Client → 系统设置** 检查运行环境，再配置隧道。模式和隧道共用草稿，保存后按状态页提示启用、重启或试切换。
